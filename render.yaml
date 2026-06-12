@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: tasmim-portfolio
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "465"
+      - key: SMTP_USER
+        value: tasmimahmed44@gmail.com
+      - key: CONTACT_TO_EMAIL
+        value: tasmimahmed44@gmail.com
+      - key: SMTP_PASS
+        sync: false
+      - key: FRONTEND_URLS
+        value: ""
